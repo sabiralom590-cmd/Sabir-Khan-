@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nation 52 • Restro Lounge Bar</title>
+<meta name="description" content="Nation 52 Restro Lounge Bar, Pune — North Indian & Chinese cuisine, cocktails and a lively outdoor dining space.">
+<style>
+:root{--bg:#0b0d12;--card:#151922;--soft:#1d2230;--text:#f7f7f8;--muted:#a7adba;--accent:#ffb23e;--accent2:#ff7a45;--line:#292e3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#090b10,#10131b 50%,#090b10);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.app{max-width:1180px;margin:auto;padding-bottom:70px}
+nav{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(9,11,16,.82);border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:space-between;padding:14px 22px}
+.logo{font-weight:900;letter-spacing:.5px}.logo span{color:var(--accent)}.navlinks{display:flex;gap:20px;color:#d8dbe2;font-size:14px}.navlinks a:hover{color:var(--accent)}
+.hero{margin:18px 16px 0;border-radius:28px;min-height:480px;position:relative;overflow:hidden;background:
+linear-gradient(90deg,rgba(5,7,11,.94),rgba(5,7,11,.58),rgba(5,7,11,.18)),
+url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{padding:70px 7%;max-width:680px}.pill{display:inline-flex;gap:8px;align-items:center;background:rgba(255,178,62,.14);border:1px solid rgba(255,178,62,.35);padding:8px 12px;border-radius:99px;color:#ffd28a;font-size:13px;font-weight:700}
+h1{font-size:clamp(42px,7vw,76px);line-height:.95;margin:20px 0 16px;letter-spacing:-3px}.hero p{font-size:18px;line-height:1.65;color:#d5d8df;max-width:600px}
+.rating{display:flex;align-items:center;gap:10px;margin:18px 0;color:#fff}.stars{color:var(--accent);letter-spacing:2px}.muted{color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{border:0;border-radius:14px;padding:13px 18px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:8px}.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#14100b}.secondary{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.12);color:white}
+section{padding:38px 16px}.section-head{display:flex;justify-content:space-between;gap:15px;align-items:end;margin-bottom:18px}.section-head h2{margin:0;font-size:30px}.section-head p{margin:5px 0 0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:var(--card);border:1px solid var(--line);padding:18px;border-radius:18px}.stat b{font-size:22px}.stat small{display:block;color:var(--muted);margin-top:5px}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:170px;gap:10px}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:18px}.gallery img:first-child{grid-row:span 2}
+.menu{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.dish{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}.dish img{width:76px;height:76px;object-fit:cover;border-radius:14px}.dish-info{flex:1}.dish-name{font-weight:800}.dish-desc{font-size:12px;color:var(--muted);margin-top:4px}.price{font-weight:900;color:var(--accent);white-space:nowrap}
+.video{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.video-card,.info-card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}.video-frame{aspect-ratio:9/16;background:#050505}.video-frame iframe{width:100%;height:100%;border:0}.info-card{padding:24px}.info-card h3{margin-top:0}.info-row{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);color:#e5e7eb}.info-row:last-child{border:0}.cta{background:linear-gradient(135deg,#191e29,#242a37);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:25px 16px;color:var(--muted);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.hero{min-height:570px}.hero-content{padding:55px 24px}.stats{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.gallery img:first-child{grid-column:span 2;grid-row:span 2}.menu,.video{grid-template-columns:1fr}.cta{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="app">
+<nav>
+  <div class="logo">NATION <span>52</span></div>
+  <div class="navlinks"><a href="#menu">Menu</a><a href="#gallery">Photos</a><a href="#reel">Reel</a><a href="#contact">Contact</a></div>
+</nav>
+
+<header class="hero">
+  <div class="hero-content">
+    <span class="pill">● OPEN NOW · CLOSES 12 AM</span>
+    <h1>Nation 52<br>Restro Lounge Bar</h1>
+    <p>North Indian & Chinese favourites in a casual blue-and-white setting with a large outdoor space. Perfect for dinner, groups, birthdays and a relaxed night out.</p>
+    <div class="rating"><span class="stars">★★★★★</span><b>4.1</b><span class="muted">3,081 Google reviews</span></div>
+    <div class="actions">
+      <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Nation%2052%20Restro%20Lounge%20Bar%20Pune" target="_blank">📍 Get Directions</a>
+      <a class="btn secondary" href="tel:07972202151">☎ Call</a>
+      <a class="btn secondary" href="https://www.instagram.com/reel/DRKSYZGCpPf/?igsh=YmMxYm9iZGlhMWxm" target="_blank">▶ Watch Reel</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="stats">
+    <div class="stat"><b>₹400–1,200</b><small>Approx. per person</small></div>
+    <div class="stat"><b>North Indian</b><small>& Chinese & multi-cuisine</small></div>
+    <div class="stat"><b>Outdoor</b><small>Large dining space</small></div>
+    <div class="stat"><b>4.1 ★</b><small>3K+ reviews</small></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="section-head"><div><h2>Photo Gallery</h2><p>Restaurant • food • lounge vibes</p></div></div>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1100&q=85" alt="Restaurant dining">
+    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=85" alt="Restaurant interior">
+    <img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&fit=crop&w=800&q=85" alt="Indian food">
+    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Food">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="Grilled food">
+  </div>
+</section>
+
+<section id="menu">
+  <div class="section-head"><div><h2>Popular Menu</h2><p>Indicative prices — replace with the restaurant's latest menu prices.</p></div></div>
+  <div class="menu">
+    <div class="dish"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Chicken Amritsari</div><div class="dish-desc">Crispy, spiced chicken starter</div></div><div class="price">₹329</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Chicken Tikka Biryani</div><div class="dish-desc">Aromatic rice with tikka</div></div><div class="price">₹399</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1626776876729-bab4369a5a5a?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Honey Chilli Potato</div><div class="dish-desc">Sweet, spicy & crunchy</div></div><div class="price">₹249</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Veg Manchurian Dry</div><div class="dish-desc">Indo-Chinese favourite</div></div><div class="price">₹229</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Non-Veg Platter</div><div class="dish-desc">Assorted signature starters</div></div><div class="price">₹599</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Garlic Naan</div><div class="dish-desc">Fresh tandoor-baked naan</div></div><div class="price">₹89</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Cold Coffee</div><div class="dish-desc">Chilled coffee with ice cream</div></div><div class="price">₹169</div></div>
+    <div class="dish"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=300&q=80"><div class="dish-info"><div class="dish-name">Sizzling Brownie</div><div class="dish-desc">Brownie with ice cream</div></div><div class="price">₹199</div></div>
+  </div>
+</section>
+
+<section id="reel">
+  <div class="section-head"><div><h2>Latest Reel</h2><p>Your Instagram video is connected here.</p></div></div>
+  <div class="video">
+    <div class="video-card"><div class="video-frame">
+      <iframe src="https://www.instagram.com/reel/DRKSYZGCpPf/embed" allowtransparency="true" allowfullscreen title="Nation 52 Instagram Reel"></iframe>
+    </div></div>
+    <div class="info-card">
+      <h3>Come for the food. Stay for the vibe.</h3>
+      <div class="info-row">📍 <span>FRQC+4JW, Cummins College, Rajaram Bridge, Karvenagar, Pune, Maharashtra 411052</span></div>
+      <div class="info-row">💰 <span>₹400–1,200 per person</span></div>
+      <div class="info-row">🍽️ <span>Dine-in · Takeaway · Delivery</span></div>
+      <div class="info-row">🕛 <span>Open now · closes around 12 AM</span></div>
+      <div class="actions">
+        <a class="btn primary" href="https://www.instagram.com/reel/DRKSYZGCpPf/?igsh=YmMxYm9iZGlhMWxm" target="_blank">Open on Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="cta">
+    <div><h2 style="margin:0 0 8px">Ready for dinner?</h2><div class="muted">Save the place, call the restaurant or get directions.</div></div>
+    <div class="actions" style="margin:0">
+      <a class="btn primary" href="tel:07972202151">☎ 079722 02151</a>
+      <a class="btn secondary" href="https://www.google.com/maps/search/?api=1&query=Nation%2052%20Restro%20Lounge%20Bar%20Pune" target="_blank">📍 Directions</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Nation 52 Restro Lounge Bar</div>
+  <div>Designed as a mobile-first restaurant app-style website.</div>
+</footer>
+</div>
+</body>
+</html>
